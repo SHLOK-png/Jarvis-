@@ -1,0 +1,50 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+}
+
+#assistant-image {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+#conversation-box {
+    margin-top: 2em;
+    width: 80vw;
+    max-width: 600px;
+    background: #1e1e1e;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.user-message {
+    text-align: right;
+    color: #90caf9;
+}
+
+.assistant-message {
+    text-align: left;
+    color: #81c784;
+}
